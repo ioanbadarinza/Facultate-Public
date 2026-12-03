@@ -23,7 +23,11 @@ distribuite. Vor fi acoperite concepte de sisteme distribuite, utilizarea platfo
 
 Există **5 cerințe obligatorii**, fiecare dintre ele necesitând o notă de trecere pentru a promova cursul:
 
-[TODO pentru 2027]: O intrebare la care studentul nu stie sa raspunda, scade nota cu 2 puncte. 
+[TODO pentru 2027]: 
+
+1. In momentul in care studentul prezinta o tema, trebuie sa stie sa raspunda la intrebari si sa modifice codul.
+2. O intrebare la care studentul nu stie sa raspunda, scade nota cu 2 puncte. 
+3. Pentru o modificare de cod pe care studentul nu stie sa o faca, se scad 2 puncte. 
 
 1. **Examen Scris**
     - Examenul va acoperi toată materia predată în timpul cursului și va fi susținut în sesiune.
